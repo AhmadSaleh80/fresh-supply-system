@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+fresh_supply.db
+.pytest_cache/
